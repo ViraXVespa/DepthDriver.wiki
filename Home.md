@@ -19,7 +19,7 @@ The "Depth" in "DepthDriver" refers to the ephemeral concept of "character depth
 
 In other systems, it is easy for character traits and information to get lost in agent sessions or dropped by an undocumented image edit. DepthDriver keeps everything documented by default so the subjects can naturally gain depth over time. 
 
-### The was no subject generator
+### There was no subject generator
 
 When I was working through trying to make art for different things using Grok, I realized there was no system for creating consistent "kinds of things" (subjects) in the pipeline.
 

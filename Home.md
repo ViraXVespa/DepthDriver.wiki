@@ -13,6 +13,30 @@ If you'd like to know about the events that led up to the creation of the DepthD
 
 ## Why it was needed
 
+### Agents need a way to give subjects depth
+
+The "Depth" in "DepthDriver" refers to the ephemeral concept of "character depth". Characters design and iterate on subjects and the system organizes them to make it easier for character depth to develop over time.
+
+In other systems, it is easy for character traits and information to get lost in agent sessions or dropped by an undocumented image edit. DepthDriver keeps everything documented by default so the subjects can naturally gain depth over time. 
+
+### The was no subject generator
+
+When I was working through trying to make art for different things using Grok, I realized there was no system for creating consistent "kinds of things" (subjects) in the pipeline.
+
+That makes working on different parts that form a greater whole a pain when working with agents. Like, if an attack has a VFX, your agent has to find the VFX, understand that system, then find the attack information, etc. Each of those steps is typically an indirect search, but DepthDriver gives things a concrete starting point.
+
+### Relative design by design
+
+By connecting all of the subjects into a singular system, the resulting data is organized in a manner that makes it easy to see what combines with what to get get an in-game result.
+
+### Local option for the compute poor
+
+When looking for a complete content pipeline, I found that the available repos were all too specialized, required subscriptions/API keys, didn't contain the features I wanted, and/or required higher spec hardware.
+
+I figured my tooling background and history designing systems for modular design would allow me to architect a pipeline that would allow people to dynamically adjust to their hardware reality and allow people to build on my baseline system to create something robust enough to function in a variety of scrnarios.
+
+### Agentic Oriented Design
+
 I'm not sure how to put this into words, so bear with me if there's a bit of a word salad here for a bit while I ruminate on this. Jotting down notes helps me think, especially when I know they'll be etched in the revision history. Anyway...
 
 Traditional game dev and agentic game dev do not optimize the same way. The layout of DepthDriver is setup to reward depth, attention to details, and character traits in its design.

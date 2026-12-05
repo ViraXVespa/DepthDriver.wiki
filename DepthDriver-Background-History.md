@@ -1,4 +1,8 @@
-## How we got here!
+# How we got here!
+
+Note: These are disorganized thoughts I plan to organize later. 
+
+## How it started
 
 In August 2026, I decided to embark on a journey to learn the ins-and-outs of developing a game using AI agents. Unlike most people on the internet, I have a decade of experience in the game industry (having worked at both AAA and indie studios) working in QA+tools development and even more years of coding knowledge to guide my experience, so I decided I would give myself the challenge of having all of the coding be done entirely by the AI agents.
 
@@ -12,4 +16,17 @@ Fast forward a bit more to October and the X Money crowdfunding efforts for my p
 
 I had about a month and a half left on my original 3 month timeline for the demo at that point in time. In that time, I went from approach to approach and repo to repo to figure out how I would implement the paperdoll equipment system that I wanted to include in my game from the start. After week after week of trying and failing to solve the gaps in that pipeline that I was encountering using Grok (and confirming my friends were actually encountering similar issues on Astra and other models), I came to the conclusion that I had to fundamentally change my approach if I was going to get create the professional quality game that meets my personal standards with a year of development.
 
-As the 3 month deadline for the demo went by and it had long passed when I had intended to start making the video content related to the game, I put that even farther in the background and started burying my head even deeper into how other people were accomplishing their art goals in their games. Unknown hours of studying and trials later, I decided that a pipeline with the robustness of DepthDriver was a necessary sidequest if I wanted to reach the good ending in my game development experiment. 
+As the 3 month deadline for the demo went by and it had long passed when I had intended to start making the video content related to the game, I put that even farther in the background and started burying my head even deeper into how other people were accomplishing their art goals in their games. Unknown hours of studying and trials later, I decided that a pipeline with the robustness of DepthDriver was a necessary sidequest if I wanted to reach the good ending in my game development experiment.
+
+## The Problem(s)
+
+I thought it was a simple ask. I wanted a paperdoll equipment system (the kind that swaps the gear on your character when you equip different things), some character customization, 8-dir animations, and pixel art styling. I set all of these goals up super early on in the project. They were the minimums for success in the game I envisioned. I figured it would be a reasonable ask. Not too simple, not too complex.
+
+Apparently, I was completely wrong. The cost for image generation, i2v generation, dealing with model drift, iterating things, and the variety needed to accomplish what I wanted would burn up all of my quota with ease. The level of fine tuning control for Grok wasn't high enough to do things reliably. I didn't have enough control to do what I wanted to do.
+
+The frontier models and low tier subscriptions just weren't going to cut it for what I wanted in my game. So I had to make a decision: Spend my budget on subscriptions for art specific tools or spend my budget on compute and go to local AI setups.
+
+Then I booted up my 5 year old work laptop and noticed it had a 16GB RTX 3080. That's 
+pretty much on par with what my $1000 game funds would have gotten me, anyway... So I lucked out. My game uses a pixel aesthetic, so I shouldn't realistically need much more than that.
+
+And then I started working with it, learning all about local models, ComfyUI, weights, more. It was a crash course in local AI.

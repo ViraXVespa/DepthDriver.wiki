@@ -1,3 +1,7 @@
+# Wiki Note
+
+The wiki is currently in the earliest stage of creation. I'm currently filling out sections with notes and memories to be organized later.
+
 # What is DepthDriver?
 
 DepthDriver is a full service content creation pipeline that aims to function as a one-stop interface for creating detailed game assets using local AI models and packaging said assets for use in various game engines.
@@ -49,7 +53,3 @@ In a traditional dev environment, if someone wants to answer "what would this ch
 In an agentic dev environment, the info the agent requires is contextual and needs to be documented efficiently for different use cases. If an agent can't easily find relevant design details, the character depth can drift between sessions. Who or what a subject is becomes more distorted as different workflows document information. Over time, different sources of truth crop up for different systems.
 
 DepthDriver is designed to correct the game development workflow to be structured with an Agentic Oriented Design. It makes characters and other subjects consistent between sessions and more efficient for agents to work with over time.
-
----
-
-Wip: writing in bursts. 

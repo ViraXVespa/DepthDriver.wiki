@@ -16,3 +16,5 @@ https://github.com/OpenDCAI/GameFactory-3A
 https://github.com/Retro-Diffusion/pixel-art-fixer
 
 https://github.com/Sunghwan0112/spritecast
+
+https://github.com/brunocpf/spritekiln

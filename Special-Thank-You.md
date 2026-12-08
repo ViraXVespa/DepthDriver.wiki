@@ -7,6 +7,8 @@ https://github.com/0x0funky/agent-sprite-forge
 
 https://github.com/gamedev-skills/awesome-gamedev-agent-skills
 
+https://github.com/JaySpiffy/GameAssetStudio
+
 https://github.com/mxgmn/MarkovJunior
 
 https://github.com/mxgmn/WaveFunctionCollapse

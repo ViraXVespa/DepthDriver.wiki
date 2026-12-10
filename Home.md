@@ -1,15 +1,18 @@
 # DepthDriver
 
-**Describe it. Approve it from your phone. Ship it to your game.**
+**Your agent does the work. You approve it. DepthDriver keeps it consistent.**
 
-DepthDriver is a local-first content pipeline for game developers. A **subject** — one character, item, or place in your game — is a single record holding its design, its lore, and every asset it needs (pictures, a 3D model, animation, sound), linked to the subjects around it. Saved ComfyUI workflows generate those assets on **your own GPU** under a per-game style lock, and a phone-first studio in plain words is where a human approves each step. After every run the studio asks *"Did that work?"* — the answers become Working / Broken marks and a Build list, so you always know which models and workflows actually work, and which are broken.
+DepthDriver is an agent-native operations layer for media production. A **subject** — a character, an item, a place, any recurring thing in the work — is a single record holding its design, its lore, and every asset it needs (pictures, a 3D model, animation, sound), linked to the subjects around it. Your agent works through a real toolkit DepthDriver exposes to it — subject data, an imaging suite, validation, jobs — instead of improvising scripts, and a phone-first studio in plain words is where a human reviews and approves each step. After every run the studio asks *"Did that work?"* — the answers become Working / Broken marks and a Build list, so you always know which models and workflows actually work, and which are broken.
 
-No paid APIs, no cloud, no weights in the repo. Your GPU, your models, your game's rules.
+Generation is built in — saved ComfyUI workflows on **your own GPU**, under a per-project style lock — and it is the arriving proof, not the premise: the operations layer around it is what is proved in production today. No paid APIs, no cloud, no weights in the repo. Your GPU, your models, your rules.
+
+**Where it's proved:** games are the flagship vertical — the full subject-to-export pipeline, proved end to end for Godot — and video is the second proved vertical: the same subject records and imaging operations are carrying real video production today.
 
 ## Who it's for
 
-- **People developing video games using agents** — DepthDriver is built for agentic development: subject records keep character depth documented and findable between sessions instead of drifting across chats and files, and an MCP server (`dd mcp`) exposes the whole pipeline to agents.
-- **Indie devs** who need a whole game's worth of art from local models, without subscription quotas deciding how much they may iterate.
+- **People making media with agents** — DepthDriver is built for agentic production: subject records keep a character's depth documented and findable between sessions instead of drifting across chats and files, and an MCP server (`dd mcp`) exposes the whole toolkit to agents.
+- **Game developers** — the flagship vertical: a whole production's worth of consistent assets from local models, without subscription quotas deciding how much you may iterate.
+- **Video creators** — the second proved vertical: character consistency across a production carried by subject records and references, not prompt luck.
 - **Anyone who wants character-consistent generation** — generating *characters* (subjects with depth, carried across every asset they need), not independent one-off assets.
 
 ## Where to start
@@ -23,7 +26,7 @@ No paid APIs, no cloud, no weights in the repo. Your GPU, your models, your game
 DepthDriver states these on its own surfaces, and the wiki keeps them:
 
 - **16 GB of VRAM is the proved baseline.** Everything shipped is built, measured, and tested on a 16 GB card. The 8, 12, and 24 GB hardware profiles are community recommendations, currently untested.
-- **Two art style packs ship** — pixel-art and flat-finish. The pack format is contributable; other styles are yours to describe in your game's style lock.
+- **Two art style packs ship** — pixel-art and flat-finish. The pack format is contributable; other styles are yours to describe in your project's style lock.
 - **Godot is the proved engine integration.** DepthDriver exports standard files any engine can import; Godot integration is the one proved end to end.
 - **The studio interface is being rebuilt.** The studio on the current release is the pre-rebuild interface; a from-scratch rebuild is in progress.
 

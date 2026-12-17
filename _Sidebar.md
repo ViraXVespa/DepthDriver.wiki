@@ -6,7 +6,7 @@
 **About**
 
 - [Background History](DepthDriver-Background-History)
-- [Special Thank You](Special-Thank-You)
+- [Credits](Credits)
 
 **In the repo**
 
@@ -15,6 +15,7 @@
 - [Command reference](https://github.com/ViraXVespa/DepthDriver/blob/main/docs/CLI.md)
 - [Configuration](https://github.com/ViraXVespa/DepthDriver/blob/main/docs/CONFIG.md)
 - [Architecture](https://github.com/ViraXVespa/DepthDriver/blob/main/docs/ARCHITECTURE.md)
+- [Credits](https://github.com/ViraXVespa/DepthDriver/blob/main/docs/credits.md)
 - [Roadmap](https://github.com/ViraXVespa/DepthDriver/blob/main/docs/ROADMAP.md)
 
 **The family**

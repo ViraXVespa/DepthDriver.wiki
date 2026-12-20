@@ -4,7 +4,7 @@
 
 DepthDriver is an agent-native operations layer for media production. A **subject** — a character, an item, a place, any recurring thing in the work — is a single record holding its design, its lore, and every asset it needs (pictures, a 3D model, animation, sound), linked to the subjects around it. Your agent works through a real toolkit DepthDriver exposes to it — subject data, an imaging suite, validation, jobs — instead of improvising scripts, and a phone-first studio in plain words is where a human reviews and approves each step. After every run the studio asks *"Did that work?"* — the answers become Working / Broken marks and a Build list, so you always know which models and workflows actually work, and which are broken.
 
-Generation is built in — saved ComfyUI workflows on **your own GPU**, under a per-project style lock — and it is the arriving proof, not the premise: the operations layer around it is what is proved in production today. No paid APIs, no cloud, no weights in the repo. Your GPU, your models, your rules.
+The pipeline takes its work by two routes. Your agent can drive it with its own tools — that route is proved, in daily production. Or DepthDriver's local AI can generate on **your own GPU**, through saved ComfyUI workflows under a per-project style lock: built in, and its results are the arriving proof, not the premise — the operations layer around both routes is what is proved in production today. No paid APIs, no cloud, no weights in the repo. Your GPU, your models, your rules.
 
 **Where it's proved:** games are the flagship vertical — the full subject-to-export pipeline, proved end to end for Godot — and video is the second proved vertical: the same subject records and imaging operations are carrying real video production today.
 
@@ -41,4 +41,4 @@ DepthDriver is one of three projects developed in tandem, built with AI agents i
 
 - [Getting Started](Getting-Started)
 - [Background History](DepthDriver-Background-History) — how DepthDriver came to exist, in the author's own words.
-- [Special Thank You](Special-Thank-You) — the open-source projects DepthDriver learned from.
+- [Credits](Credits) — the open-source projects DepthDriver learned from, and the prior art it studied.
